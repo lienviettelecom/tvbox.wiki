@@ -1,15 +1,15 @@
 Lắp đặt Android TV Box tận nơi tại Đà Nẵng | Liên Việt Telecom
 
 Android TV Box chính hãng ở tại Đà Nẵng Android TV box tại Đà Nẵng (Himedia, Minix, Mygica, M8S, MXQ)
-Địa chỉ: 42 Phạm Hùng, Cẩm Lệ, TP. Đà Nẵng - Hotline: 0975.091.838
+Địa chỉ: 42 Phạm Hùng, Cẩm Lệ, TP. Đà Nẵng - **Hotline: 0975.091.838**
 
-Lắp đặt trọn gói tv box chỉ 1,190,000VND
+**Lắp đặt trọn gói tv box chỉ 1,190,000VND**
 Tặng kèm tài khoản VIP xem phim online
 Bảo hành 12 tháng 1 đổi 1
 
 Android TV Box ở Đà Nẵng, Hội An, Quảng Nam, tv box mxq, tv box m8s, tv box himedia,.... Android TV box tại Đà Nẵng
 
-ANDROID TV BOX MXQ
+**ANDROID TV BOX MXQ**
 Thông số kỹ thuật Android TV Box MXQ S805:
 Ram 1GB/ Rom 8Gb 
 CPU 4 nhân 
@@ -19,9 +19,9 @@ Hát karaoke miễn phí 6 số trên android tv box cập nhật liên tục
 Chơi youtube, zingmp3, zingtv,.... CHplay,....
 Giá khuyến mãi thiết bị Tv Box MXQ: 1,190,000VND
 Bảo hành 1 đổi 1 trong 12 tháng
+![Android Tv Box MXQ](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAXDAAAAJDY0MDAxNDE4LWI4ZWEtNDhlNC1iMzBlLThiNWI1Y2Y4MTNmMw.jpg)
 
-
-ANDROID TV BOX M8S
+**ANDROID TV BOX M8S**
 Thông số kỹ thuật Android TV Box M8S:
 Ram 2GB/ Rom 8Gb 
 CPU 4 nhân 
@@ -31,12 +31,11 @@ Hát karaoke miễn phí 6 số trên android tv box cập nhật liên tục
 Chơi youtube, zingmp3, zingtv,.... CHplay,....
 Giá khuyến mãi thiết bị Tv Box M8S: 1,590,000VND
 Bảo hành 1 đổi 1 trong 12 tháng
-
+![](https://media.licdn.com/mpr/mpr/jc/AAEAAQAAAAAAAAScAAAAJDAzNjdkYzIzLTI4YzgtNGI4Ny04MGRjLTgyMDcxMDQ5ZDhlNA.jpg)
 Hình ảnh Android TV Box M8S trên TV khi mở giao diện chính và 200 kênh truyền hình miễn phí, các kho phim HDplay, HDviet, . . . 
-
-
-
-
+![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAa9AAAAJDM1ZGQ3MzdmLTAyMjktNGEyNS1iZTQyLTNiOGNlZTY3OWRhMA.jpg)
+![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAVsAAAAJGQwYmNkNjUwLTQ0ZjItNGQxNS05NWU1LWJkMGRjYzkxNWU5MQ.jpg)
+![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAARgAAAAJDRmMTcwZGQ1LWQ1ZWQtNDU4ZC1hNzZjLTBiOTAyOTdhOTg3Ng.jpg)
 
 Ngoài MXQ và M8S, công ty mình còn cung cấp các sản phẩm android TV box thương hiệu Himedia, Minix, Mygica....Giá sản phẩm chi tiết dưới đây
 
