@@ -56,7 +56,7 @@ Các tính năng phụ trội bên ngoài như khả năng cài ứng dụng, l�
 
 2. Lựa chọn thiết bị
 
-Sau khi đã xác định được mình cần gì ở một TV Box, bạn có thể bắt đầu tìm hiểu các thiết bị. Hiện nay các thiết bị trên thị trường rất đa dạng, có thể kể đến một vài hãng quen thuộc như Dune, Popcorn Hour hay TViX đối với đầu phát chuyên dụng, MyGica, Kiwi hay VNPT Smartbox đối với đầu phát Android. Mỗi hãng đều có nhiều sản phẩm nhắm đến những phân khúc khác nhau, bạn có thể đưa ra lựa chọn dựa trên nhu cầu sử dụng và khả năng chi trả của mình.
+Sau khi đã xác định được mình cần gì ở một TV Box, bạn có thể bắt đầu tìm hiểu các thiết bị. Hiện nay các thiết bị trên thị trường rất đa dạng, có thể kể đến một vài hãng quen thuộc như [Himedia](http://mxtvbox.net/danh-muc/android-tv-box/tv-box-himedia/), [Minix](http://mxtvbox.net/danh-muc/android-tv-box/tv-box-minix/), Enybox, Zidoo, Mygical... đối với đầu phát chuyên dụng, MyGica, Kiwi hay VNPT Smartbox đối với đầu phát Android. Mỗi hãng đều có nhiều sản phẩm nhắm đến những phân khúc khác nhau, bạn có thể đưa ra lựa chọn dựa trên nhu cầu sử dụng và khả năng chi trả của mình.
 
 TV Box là gì
 
@@ -68,6 +68,6 @@ Khi chọn mua [tv box](http://mxtvbox.net), bạn cũng nên để ý tới kh�
 
 Sau khi đã chốt được danh sách các thiết bị muốn mua, bạn nên ra các cửa hàng để trải nghiệm trực tiếp thiết bị. Với nhiều thiết bị thì bạn có thể tìm được giá tốt ở các diễn đàn chuyên về HD, như HDVietnam. Thậm chí với một số cửa hàng, nếu như bạn có quen biết trên diễn đàn thì có thể mua giá rẻ hơn so với giá niêm yết. Trước khi lựa chọn một cửa hàng hoặc người bán, bạn nên tìm hiểu kỹ lịch sử mua bán của người bán, để đảm bảo họ không có "phốt" về kinh doanh hoặc bảo hành.
 
-Trong thời gian tới, VnReview sẽ có những bài đánh giá về TV Box trên thị trường Việt Nam. Hi vọng những tư vấn và đánh giá sắp tới của VnReview sẽ giúp bạn lựa chọn được TV Box phù hợp cho gia đình.
+Trong thời gian tới, chúng tôi sẽ có những bài đánh giá về TV Box trên thị trường Việt Nam. Hi vọng những tư vấn và đánh giá sắp tới của MXtvbox.net sẽ giúp bạn lựa chọn được TV Box phù hợp cho gia đình.
 
 _Theo [MXtvbox.net](http://mxtvbox.net)_
