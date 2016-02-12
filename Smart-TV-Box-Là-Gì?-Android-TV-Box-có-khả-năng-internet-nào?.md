@@ -5,6 +5,7 @@ Hiện nay, khi muốn tìm mua một loại đầu phát giải trí cho gia đ
 TV Box là gì
 
 TV Box đơn giản là một thiết bị được kết nối với TV của bạn, hỗ trợ các chức năng giải trí như xem phim, nghe nhạc hay sử dụng các ứng dụng qua mạng Internet. TV Box thường kết nối với TV qua cổng HDMI, do vậy phần lớn các loại TV mới đều có thể sử dụng với TV Box.
+![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAa9AAAAJDM1ZGQ3MzdmLTAyMjktNGEyNS1iZTQyLTNiOGNlZTY3OWRhMA.jpg)
 
 Do đáp ứng được nhiều nhu cầu giải trí, giá thành không quá cao (thường dưới 5 triệu đồng) và có kích thước nhỏ gọn (thường chỉ nhỏ hơn hoặc bằng đầu đĩa DVD) nên TV Box được nhiều khách hàng lựa chọn cho mục đích giải trí trong gia đình. Với TV Box thì người dùng cũng không cần thiết phải bỏ thêm một số tiền lớn để mua Smart TV, mà có thể dùng số tiền đó để nâng cấp lên loại TV kích thước lớn hơn hoặc hiển thị đẹp hơn.
 
