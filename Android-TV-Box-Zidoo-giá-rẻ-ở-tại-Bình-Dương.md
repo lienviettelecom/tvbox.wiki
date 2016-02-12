@@ -3,7 +3,7 @@ Năm 2015 là một năm thành công của các hãng sản xuất Android tv b
  
 Với rất nhiều chức năng và thương hiệu đầu phát như hiện nay, việc chọn lựa một sản phẩm thích hợp không phải dễ dàng. Trong phân khúc Android [TV Box](http://mxtvbox.net/mua-ngay-android-box-tv-binh-duong-re-ben-dep/) dưới 1 triệu 5 thì có thể nhắc đến HIMEDIA Q1 hay Android Tv Box GR là những tên tuổi đã có thương hiệu và độ ổn định. Nhưng mới đây hãng sản xuất [Android Box](http://mxtvbox.net/mua-ngay-android-box-tv-binh-duong-re-ben-dep/) quốc tế Zidoo vừa tung ra 1 sản phẩm ở phân khúc giá rẻ nhưng hiệu năng sử dụng và độ bền rất tốt đó là siêu phẩm Zidoo X1.
  
-
+![android tv box zidoo x1](http://androidtvbox.eu/wp-content/uploads/2015/07/zidoo-x1-featured_1.jpg)
 Zidoo X1 với thiết kế độc đáo, tối ưu mọi thứ​
  
 Android Box Zidoo X1 sử dụng dòng chip mới Allwinner H3 với cấu hình CPU Quadcore lõi tứ, RAM 1GB DDR3, ROM 8GB và chạy hệ điều hành Android 4.4.2. Đây là cấu hình tiêu biểu của các dòng sản phẩm ở phân khúc bình dân, tuy nhiên tất cả mọi thứ đã được tối ưu trên Zidoo X1.
@@ -23,7 +23,7 @@ Với thiết kế sang trọng, đẹp mắt:
  
 Android TV Box Zidoo X1 nổi bật với thiết kế hình mái vòm có màu bạc, không đi theo khuôn mẫu màu đen hộp hình vuông hay hình chữ nhật như thường thấy của các dòng Android TV Box khác trên thị trường.
  
-
+![android tv box zidoo x1 giá rẻ](https://i.ytimg.com/vi/ijho7fxpn68/maxresdefault.jpg)
 Android TV Box Zidoo X1 thiết kế sang trọng, đẹp mắt
  
 Các cổng kết nối ngoại vi được thiết kế khá hài hòa, có đầy đủ các cổng kết nối: 1 cổng HDMI, 1 cổng AV, 2 cổng USB, 1 cổng LAN RJ45, 1 nguồn.
