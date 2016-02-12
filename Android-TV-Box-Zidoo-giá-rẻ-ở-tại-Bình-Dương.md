@@ -1,6 +1,6 @@
 # Android TV Box Zidoo giá rẻ ở tại Bình Dương
 Năm 2015 là một năm thành công của các hãng sản xuất Android tv box với số lượng thiết bị bán ra trên thị trường là rất lớn. Vì thế các hãng sản xuất đã cho ra mắt rất nhiều mẫu mới với cấu hình cao và mẫu mã đa dạng.
- 
+ ![](http://www.hdmedia.ir/newshop/image/cache/data/zidoo/zidoo-x1-android-tv-box-allwinner-h3-quad-500x500.jpg)
 Với rất nhiều chức năng và thương hiệu đầu phát như hiện nay, việc chọn lựa một sản phẩm thích hợp không phải dễ dàng. Trong phân khúc Android [TV Box](http://mxtvbox.net/mua-ngay-android-box-tv-binh-duong-re-ben-dep/) dưới 1 triệu 5 thì có thể nhắc đến HIMEDIA Q1 hay Android Tv Box GR là những tên tuổi đã có thương hiệu và độ ổn định. Nhưng mới đây hãng sản xuất [Android Box](http://mxtvbox.net/mua-ngay-android-box-tv-binh-duong-re-ben-dep/) quốc tế Zidoo vừa tung ra 1 sản phẩm ở phân khúc giá rẻ nhưng hiệu năng sử dụng và độ bền rất tốt đó là siêu phẩm Zidoo X1.
  
 ![android tv box zidoo x1](http://androidtvbox.eu/wp-content/uploads/2015/07/zidoo-x1-featured_1.jpg)
@@ -33,7 +33,7 @@ Các cổng kết nối ngoại vi được thiết kế khá hài hòa
 Android TV Zidoo X1 được trang bị thế hệ điều khiển từ xa mới, với các phím được lập trình để mang đến các phương thức điều khiển dễ dàng và tiện lợi nhất. Điều khiển của Android TV Box Zidoo X1 cho phép chúng ta học một vài chức năng của bộ điều khiển TV như AV/TV (chọn đường tín hiệu vào cho TV), Tắt/mở TV, tăng giảm âm lượng TV.
  
 
- 
+ ![](http://androidtvbox.eu/wp-content/uploads/2015/07/Zidoo-X1-inside-box.jpg)
  Mặt dưới của điều khiển Android TV Box Zidoo X1 là hướng dẫn ngắn về cách sử dụng điều khiển này để học một số chức năng của điều khiển TV. Các bước thực hiện như sau:
  
 - Để 2 cái điều khiển quay con mắt phát tín hiệu vào nhau.
