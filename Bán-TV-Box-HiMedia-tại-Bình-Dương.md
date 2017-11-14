@@ -9,7 +9,7 @@ Xem chi tiết tại đây: [MXtvbox.net](http://mxtvbox.net)
 
 **Hotline: 0943.738.838**
 ![](https://bizweb.dktcdn.net/100/251/498/files/khuyen-mai-tv-box-740k.png?v=1508220272127)
-Thiết bị Android TV Box [Himedia Q1IV](http://mxtvbox.net/android-tv-box/himedia-q1-iv-1gb-ram-8gb-rom-quad-core/) (8GB/1GB, Chíp 4 nhân) ra mắt 2014
+Thiết bị Android TV Box [Himedia Q1IV](https://mxtvbox.net/himedia-q1) (8GB/1GB, Chíp 4 nhân) ra mắt 2014
 Cấu hình cơ bản: Ram 1GB, bộ nhớ 8GB, chip 4 nhân hỗ trợ 2 cổng USB, HDMI, A/V, LAN, kết nối wifi
 **Giá bán: 1,190,000 VND (Bảo hành 12 tháng)**
 Lắp đặt tận nơi miễn phí Thủ Dầu Một, Bình Dương (Cty có sẵn TV cho anh chị em đến trải nghiệm thiết bị)
