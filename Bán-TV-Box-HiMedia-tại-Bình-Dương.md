@@ -14,7 +14,7 @@ Cấu hình cơ bản: Ram 1GB, bộ nhớ 8GB, chip 4 nhân hỗ trợ 2 cổng
 **Giá bán: 1,190,000 VND (Bảo hành 12 tháng)**
 Lắp đặt tận nơi miễn phí Thủ Dầu Một, Bình Dương (Cty có sẵn TV cho anh chị em đến trải nghiệm thiết bị)
 ![Himedia Q1IV chính hãng](https://nhattao.cdnforo.com/cloud/image/600x/27/fontbHiMediabfontfontbQ1bfontAndroid44SmartTVjpg3fb26334243a2a96349f20591d0d5691.jpg)
-
+![](http://himediatech.vn/uploads/mix/2017/02/himedia-a5-1.jpg)
 Thiết bị Android TV Box [Himedia Q3IV](http://mxtvbox.net/android-tv-box/himedia-q3-iv-quad-core-1gb8gb/) (8GB/1GB, Chíp 4 nhân) ra mắt 2014
 Cấu hình cơ bản: Ram 1GB, bộ nhớ 8GB, chip 4 nhân hỗ trợ 2 cổng USB, HDMI, A/V, LAN, kết nối wifi
 **Giá bán: 1,590,000 VND (Bảo hành 12 tháng)**
