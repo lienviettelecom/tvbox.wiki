@@ -6,7 +6,9 @@ CÔNG TY TNHH MTV TM-DV THIẾT BỊ VIỄN THÔNG LIÊN VIỆT
 ĐỊA CHỈ CÔNG TY: 634 LÊ HỒNG PHONG, P. PHÚ HOÀ, TP. THỦ DẦU MỘT, BD
 
 HOTLINE: 0943.738.838
+
 I. GIỚI THIỆU VỀ ANDOID TIVI BOX
+
 Ngày nay, việc lựa chọn một loại thiết bị giải trí đa phương tiện luôn là mối quan tâm hàng đầu của mọi gia đình. Có một thiết bị được tích hợp đầy đủ các loại hình giải trí tại gia như xem truyền hình, xem phim, nghe nhạc, đọc báo, lướt web, chơi game và thậm chí là karaoke đó chính là Android TV Box. Tại Bình dương mạng lưới internet phát triển mạnh mẽ phủ rộng gần như hầu hết từ các huyện, thị xã: Dĩ An, Thuận An, Bến Cát, Tân uyên, bắc tân uyên, bàu bàng, phú giáo, dầu tiếng nên việc tậu cho mình 1 thiết bị Andoid tv box phục vụ cho nhu cầu giải trí là vô cùng thuận tiện và cần thiết
 
 Android TV Box là gì ?
@@ -21,7 +23,8 @@ Xem phim HD online trên Android TV Box
 
 
 
-
+![](https://cdn-images-1.medium.com/max/800/1*5dWUylNg6KL8WatsyxYLEw.png)
+![](https://cdn-images-1.medium.com/max/800/1*gF9MVojjNftdEEGs11yW6w.png)
 
 VINA BOX X2 SẢN PHẨM BÁN CHẠY 2016–2017
 
