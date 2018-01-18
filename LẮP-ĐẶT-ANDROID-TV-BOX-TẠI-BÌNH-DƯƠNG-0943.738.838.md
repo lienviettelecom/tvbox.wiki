@@ -14,11 +14,12 @@ Tính năng vượt trội của VINABOX X2
 - Xem hoạt hình, kênh thiếu nhi, Xem bóng đá, xem phim trên tivi của bạn.
 
 Cấu hình của [Android TV Box](http://mxtvbox.net) [Vinabox X2](https://mxtvbox.net/vinabox-x2):
-Hệ điều hành: Android 4.4.2
-Bộ nhớ RAM: 1G
-Bộ nhớ ROM: 8G
-CPU: Rockchip RK3128
-USB: 2 cổng
+
+- Hệ điều hành: Android 4.4.2
+- Bộ nhớ RAM: 1G
+- Bộ nhớ ROM: 8G
+- CPU: chip 4 nhân 1.5Ghz, Rockchip RK3128
+- USB: 2 cổng
 quý khách hàng  xem thêm sản phẩm [tại đây](http://mxtvbox.net)
 * Cần tư vấn liên hệ: (0274)3.834.959 – 0943.738.838
 
