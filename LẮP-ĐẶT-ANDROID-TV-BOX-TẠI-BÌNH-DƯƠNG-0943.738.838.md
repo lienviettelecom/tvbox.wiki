@@ -27,4 +27,4 @@ Kho chương trình đặc sắc như sau:
 
 FacebookTwitterGoogle+EmailPrintFriendlyShare0
 Truyền hình ANDROI TV
-Thẻ: android box gia re, daily android box tai quan 2, dau android tv box, san pham android tv box, truyenhinh android tv box, truyenhinhthongminh
+Thẻ: android box gia re, daily android box tai Bình Dương, dau android tv box, san pham android tv box, truyenhinh android tv box, truyenhinhthongminh
